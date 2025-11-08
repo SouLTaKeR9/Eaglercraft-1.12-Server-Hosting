@@ -1,0 +1,8 @@
+max-homes: 15
+home-settings:
+  allow-teleport: true
+  teleport-delay: 5
+  home-name-requirements:
+    min-length: 3
+    max-length: 16
+    allowed-characters: "a-zA-Z0-9_"

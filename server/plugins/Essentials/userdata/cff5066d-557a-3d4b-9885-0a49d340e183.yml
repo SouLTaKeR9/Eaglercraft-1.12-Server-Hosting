@@ -1,0 +1,61 @@
+teleportenabled: true
+teleportauto: false
+godmode: false
+muted: false
+jailed: false
+ip-address: 0:0:0:0:0:0:0:1%0
+afk: false
+socialspy: false
+npc: false
+powertoolsenabled: true
+accepting-pay: true
+baltop-exempt: false
+timestamps:
+  lastteleport: 1762529854764
+  lastheal: 0
+  mute: 0
+  jail: 0
+  onlinejail: 0
+  logout: 1762579266500
+  login: 1762579137249
+  kits:
+    tools: 1762381743316
+    firework: 1762213360527
+    notch: 1762356909269
+    dtools: 1762381639389
+    color: 1762357009299
+money: '120838.00'
+last-account-name: SouLTaKeRYT
+lastlocation:
+  world: 8f506f3a-dc60-4783-a45e-482510dd625a
+  world-name: world
+  x: -8188.068841128429
+  y: 18.5
+  z: -4693.87697380193
+  yaw: -250.3499755859375
+  pitch: 17.699983596801758
+logoutlocation:
+  world: 8f506f3a-dc60-4783-a45e-482510dd625a
+  world-name: world
+  x: -8374.406467624141
+  y: 78.0
+  z: -4864.902160647454
+  yaw: 124.650390625
+  pitch: 43.79997253417969
+homes:
+  village:
+    world: 8f506f3a-dc60-4783-a45e-482510dd625a
+    world-name: world
+    x: -472.2173601394589
+    y: 72.0
+    z: 517.2041078760312
+    yaw: 11.4000244140625
+    pitch: 30.600187301635742
+  taph:
+    world: 8f506f3a-dc60-4783-a45e-482510dd625a
+    world-name: world
+    x: 73.28433190653574
+    y: 64.0
+    z: 751.1897881944072
+    yaw: 191.39834594726562
+    pitch: 31.950016021728516

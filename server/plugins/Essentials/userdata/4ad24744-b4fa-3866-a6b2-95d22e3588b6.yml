@@ -1,0 +1,38 @@
+teleportenabled: true
+teleportauto: false
+godmode: false
+muted: false
+jailed: false
+ip-address: 0:0:0:0:0:0:0:1%0
+afk: false
+socialspy: false
+npc: false
+powertoolsenabled: true
+accepting-pay: true
+baltop-exempt: false
+timestamps:
+  lastteleport: 0
+  lastheal: 0
+  mute: 0
+  jail: 0
+  onlinejail: 0
+  logout: 1762528916500
+  login: 1762528626829
+money: '0'
+last-account-name: taph
+logoutlocation:
+  world: 8f506f3a-dc60-4783-a45e-482510dd625a
+  world-name: world
+  x: 106.75153062720449
+  y: 69.7531999805212
+  z: 394.8227412758581
+  yaw: -340.6501770019531
+  pitch: 23.84999656677246
+lastlocation:
+  world: 8f506f3a-dc60-4783-a45e-482510dd625a
+  world-name: world
+  x: 112.85071638131222
+  y: 76.0
+  z: 184.77063308003255
+  yaw: -35.39990234375
+  pitch: 51.44998550415039

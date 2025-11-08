@@ -1,0 +1,7 @@
+name: MyHomesPlugin
+version: 1.0.0
+main: com.example.homes.Main
+commands:
+  home:
+    description: Manage your homes
+    usage: /home <set|tp|list> [homeName]

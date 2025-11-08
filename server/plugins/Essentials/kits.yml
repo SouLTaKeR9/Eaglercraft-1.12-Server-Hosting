@@ -1,0 +1,63 @@
+kits:
+  tools:
+    delay: 10
+    items:
+    - stonesword 1
+    - stoneshovel 1
+    - stonepickaxe 1
+    - stoneaxe 1
+  dtools:
+    delay: 600
+    items:
+    - dpickaxe 1 efficiency:1 durability:1 fortune:1 name:&4Gigadrill lore:The_drill_that_&npierces|the_heavens
+    - dshovel 1 digspeed:3 name:Dwarf lore:Diggy|Diggy|Hole
+    - lhelm 1 color:255,255,255 name:Top_Hat lore:Good_day,_Good_day
+    - daxe:780 1
+    - /broadcast {USERNAME} just got some fancy tools!
+  notch:
+    delay: 6000
+    items:
+    - playerhead 1 player:Notch
+  color:
+    delay: 6000
+    items:
+    - writtenbook 1 title:&4Book_&9o_&6Colors author:KHobbits lore:Ingame_color_codes
+      book:Colors
+  firework:
+    delay: 6000
+    items:
+    - fireworkrocket 1 name:Angry_Creeper color:red fade:green type:creeper power:1
+    - fireworkrocket 1 name:Starry_Night color:yellow,orange fade:blue type:star effect:trail,twinkle
+      power:1
+    - fireworkrocket 2 name:Solar_Wind color:yellow,orange fade:red shape:large effect:twinkle
+      color:yellow,orange fade:red shape:ball effect:trail color:red,purple fade:pink
+      shape:star effect:trail power:1
+  loser:
+    delay: 2
+    items:
+    - diamondaxe:-1 1 dig_speed:3 loot_bonus_blocks:1
+    - diamondpickaxe:-98 1 dig_speed:2 silk_touch:1
+    - diamondsword:49 1 damage_all:5 fire_aspect:1 durability:1
+    - diamondshovel:-125 1 name:Dwarf lore:Diggy|Diggy|Hole dig_speed:3
+    - totem 44
+    - cookedmutton 46
+    - waterbucket 1
+    - sprucedooritem 2
+    - diamondsword:48 1 damage_all:5 fire_aspect:1 durability:1
+    - diamondaxe:-25 1 dig_speed:3 loot_bonus_blocks:1
+    - mutton 17
+    - diamondshovel:50 1 name:Dwarf lore:Diggy|Diggy|Hole dig_speed:3
+    - diamondshovel:50 1 name:Dwarf lore:Diggy|Diggy|Hole dig_speed:3
+    - diamondaxe:-71 1 dig_speed:3 loot_bonus_blocks:1
+    - diamondaxe:-71 1 dig_speed:3 loot_bonus_blocks:1
+    - diamondsword:65 1 damage_all:5 fire_aspect:1 durability:1
+    - diamondaxe:-71 1 dig_speed:3 loot_bonus_blocks:1
+    - diamondaxe:-71 1 dig_speed:3 loot_bonus_blocks:1
+    - diamondaxe:-71 1 dig_speed:3 loot_bonus_blocks:1
+    - glasspane 30
+    - pineplank:1 58
+    - pineplank:1 64
+    - pineplank:1 64
+    - glasspane 64
+    - leatherhelmet:17 60 oxygen:3 color:10511680
+    - totem 63

@@ -1,0 +1,38 @@
+teleportenabled: true
+teleportauto: false
+godmode: false
+muted: false
+jailed: false
+ip-address: 0:0:0:0:0:0:0:1%0
+afk: false
+socialspy: false
+npc: false
+powertoolsenabled: true
+accepting-pay: true
+baltop-exempt: false
+timestamps:
+  lastteleport: 0
+  lastheal: 0
+  mute: 0
+  jail: 0
+  onlinejail: 0
+  logout: 1762529530142
+  login: 1762529177059
+money: '0'
+last-account-name: diddy6767667
+lastlocation:
+  world: 8f506f3a-dc60-4783-a45e-482510dd625a
+  world-name: world
+  x: 214.85564075490242
+  y: 70.41999998688698
+  z: 252.52790207453174
+  yaw: -126.150146484375
+  pitch: 8.09996509552002
+logoutlocation:
+  world: 8f506f3a-dc60-4783-a45e-482510dd625a
+  world-name: world
+  x: 212.30000001192093
+  y: 52.0
+  z: 338.30000001192093
+  yaw: 64.80072021484375
+  pitch: 39.0

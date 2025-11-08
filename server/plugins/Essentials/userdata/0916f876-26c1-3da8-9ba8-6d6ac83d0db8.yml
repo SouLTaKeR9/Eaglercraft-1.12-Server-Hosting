@@ -1,0 +1,38 @@
+teleportenabled: true
+teleportauto: false
+godmode: false
+muted: false
+jailed: false
+ip-address: 0:0:0:0:0:0:0:1%0
+afk: false
+socialspy: false
+npc: false
+powertoolsenabled: true
+accepting-pay: true
+baltop-exempt: false
+timestamps:
+  lastteleport: 0
+  lastheal: 0
+  mute: 0
+  jail: 0
+  onlinejail: 0
+  logout: 1762434451932
+  login: 1762434409618
+money: '0'
+last-account-name: copper_engineer
+lastlocation:
+  world: 8f506f3a-dc60-4783-a45e-482510dd625a
+  world-name: world
+  x: 183.5
+  y: 70.0
+  z: 237.5
+  yaw: 6.449999809265137
+  pitch: -12.75
+logoutlocation:
+  world: 8f506f3a-dc60-4783-a45e-482510dd625a
+  world-name: world
+  x: 74.42169681700958
+  y: 61.5625
+  z: 747.0950345083453
+  yaw: -345.8997802734375
+  pitch: 11.100007057189941
